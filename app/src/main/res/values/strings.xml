@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">LivePath</string>
+    <string name="title">LivePath</string>
+    <string name="subtitle">نمایش زنده‌ی جلوی پا هنگام راه رفتن با گوشی</string>
+    <string name="btn_grant_overlay">۱) دسترسی نمایش روی برنامه‌ها</string>
+    <string name="btn_grant_camera">۲) دسترسی دوربین</string>
+    <string name="btn_start">شروع نمایش</string>
+    <string name="btn_stop">توقف</string>
+    <string name="label_height">ارتفاع نوار دوربین</string>
+    <string name="label_source">منبع دوربین</string>
+    <string name="source_auto">خودکار (اولتراواید در صورت وجود)</string>
+    <string name="source_ultrawide">اجباری: اولتراواید</string>
+    <string name="source_main">اجباری: دوربین اصلی</string>
+    <string name="notif_channel">LivePath Overlay</string>
+    <string name="notif_title">LivePath فعال است</string>
+    <string name="notif_text">نوار دوربین بالای صفحه در حال نمایش است</string>
+</resources>

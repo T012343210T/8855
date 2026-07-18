@@ -1,0 +1,9 @@
+<resources>
+    <color name="bg_dark">#070B18</color>
+    <color name="bg_card">#0E1630</color>
+    <color name="accent_blue">#2E7CF6</color>
+    <color name="accent_blue_light">#6FB6FF</color>
+    <color name="text_primary">#F2F6FF</color>
+    <color name="text_secondary">#9FB0D9</color>
+    <color name="danger">#FF5C5C</color>
+</resources>
